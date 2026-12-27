@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-60 -82 104 88">
+  <g stroke="#824933" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" fill="#fffbf3">
+    <!-- Tail and far paws -->
+    <g class="tail">
+      <path stroke="#824933" stroke-width="13" fill="none" d="M-23-18Q-41-14-45-33Q-47-39-52-37"/>
+      <path stroke-width="8.5" stroke="#fff4e9" fill="none" d="M-23-18Q-41-14-45-33Q-47-39-52-37"/>
+    </g>
+    <g class="far" fill="#ffded1">
+      <path d="M-25-16L-15-17L-6-7Q0 2-13 0Z"/>
+      <path d="M8-14L20-19L19-6Q18 2 9 0Z"/>
+    </g>
+    <!-- Coat, ears, paws and scarf -->
+    <path d="M-28-10C-42-30-15-49 5-37L20-29L17-12Q7-4-10-5Q-22-5-28-10Z"/>
+    <path fill="#39cfb2" d="M-6-32L-26-42L-23-36L-33-34Q-19-26-6-25L2-16L9-20Z"/>
+    <g class="near">
+      <path d="M-25-20Q-31-14-32-7C-38-4-34 2-27 0L-14-10"/>
+      <path d="M6-11Q8-4 20-2C28 1 31-6 26-9L17-16"/>
+    </g>
+    <g class="head">
+      <path d="M-11-41Q-16-68-8-61L5-53Q13-55 21-52L33-60Q40-63 36-38C48-11 18-9 3-13Q-24-17-11-41Z"/>
+      <path stroke="none" fill="#ffb6a6" d="M-7-46L-9-57L0-51ZM25-50L33-55L33-45Z"/>
+      <ellipse fill="#ffb9af" stroke="none" cx="0" cy="-26" rx="5" ry="2.9"/>
+      <ellipse fill="#ffb9af" stroke="none" cx="31" cy="-26" rx="4.6" ry="2.9"/>
+      <path fill="none" stroke-width="1.6" d="M-7-28L-16-30M-7-25L-15-23M36-28L43-30M36-24L42-22"/>
+      <g class="blink" stroke="none" fill="#5e3528">
+        <ellipse cx="5" cy="-33" rx="3.5" ry="4.7"/>
+        <ellipse cx="27" cy="-33" rx="3.5" ry="4.7"/>
+        <circle cx="6" cy="-34.4" r="1.25" fill="white"/><circle cx="28" cy="-34.4" r="1.25" fill="white"/>
+      </g>
+      <path fill="#ff9e8b" stroke-width="1.7" d="M12-28Q16-30 20-28Q16-15 12-28Z"/>
+      <path fill="#fffbf3" stroke-width="1.8" d="M10-29Q12-26 16-29Q20-26 22-29"/>
+      <path fill="#ed917d" stroke="none" d="M14-31Q16-33 18-31L16-29Z"/>
+      <path fill="#ffbf22" stroke="#b86c12" stroke-width="1.85" d="M-2-55C-3-66 6-69 11-67C24-69 25-54 19-52Q9-49 0-53Z"/>
+      <path fill="#81c94d" stroke="#478539" stroke-width="1.8" d="M9-67Q8-77 20-77Q19-68 9-67Z"/>
+      <path fill="none" stroke="#a06026" d="M9-66L6-70"/>
+      <path fill="none" stroke="#fff7b8" stroke-width="3" d="M2-59L4-62"/>
+    </g>
+  </g>
+</svg>

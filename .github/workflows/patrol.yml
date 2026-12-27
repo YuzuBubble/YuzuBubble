@@ -1,0 +1,28 @@
+name: 柚子猫巡逻
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 17 * * *'
+
+permissions:
+  contents: write
+
+concurrency: yuzu-calendar
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: 读取公开贡献日历，生成日间和夜间动画
+        run: node scripts/calendar.mjs
+      - name: 只提交有变化的日历
+        run: |
+          git add -- assets/patrol*.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "更新柚子猫的散步路线"
+          git push origin HEAD:main
